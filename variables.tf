@@ -1,12 +1,11 @@
 variable "env" {
     type = string
-    default = "homolog"
+    default = "prd"
 }
 
 variable "vpc_name" {
     type = string
-    default = "terraform-vpc"
-    # sensitive = true
+    default = "jeferson-tf"
 }
 
 variable "pub_subnet_1a_name" {
