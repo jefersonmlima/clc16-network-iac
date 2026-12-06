@@ -1,6 +1,6 @@
 variable "env" {
     type = string
-    default = "hml"
+    default = "homolog"
 }
 
 variable "vpc_name" {
